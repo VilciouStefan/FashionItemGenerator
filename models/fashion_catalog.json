@@ -1,0 +1,2885 @@
+{
+  "model_sha256": "dc2bd1a0792ef9facd98f1c4bfd4b000d312854c80168b528876fcd4cc9c0936",
+  "items": [
+    {
+      "path": "train/Shirt/189807.jpg",
+      "image_id": 4286,
+      "prediction": "Shirt",
+      "confidence": 0.25101563334465027
+    },
+    {
+      "path": "train/Shirt/172368.jpg",
+      "image_id": 45597,
+      "prediction": "Jacket",
+      "confidence": 0.3197421133518219
+    },
+    {
+      "path": "train/Shirt/188602.jpg",
+      "image_id": 3023,
+      "prediction": "Shirt",
+      "confidence": 0.8055970668792725
+    },
+    {
+      "path": "train/Shirt/54105.jpg",
+      "image_id": 45611,
+      "prediction": "Shirt",
+      "confidence": 0.6639484763145447
+    },
+    {
+      "path": "train/Shirt/187992.jpg",
+      "image_id": 2599,
+      "prediction": "Coat",
+      "confidence": 0.4569911062717438
+    },
+    {
+      "path": "train/Shirt/242603.jpg",
+      "image_id": 26659,
+      "prediction": "Shirt",
+      "confidence": 0.5005484819412231
+    },
+    {
+      "path": "train/Shirt/106740.jpg",
+      "image_id": 42577,
+      "prediction": "Shirt",
+      "confidence": 0.898518979549408
+    },
+    {
+      "path": "train/Shirt/219322.jpg",
+      "image_id": 35730,
+      "prediction": "Shirt",
+      "confidence": 0.4543881118297577
+    },
+    {
+      "path": "train/Shirt/314378.jpg",
+      "image_id": 44661,
+      "prediction": "Shirt",
+      "confidence": 0.670581042766571
+    },
+    {
+      "path": "train/Shirt/88122.jpg",
+      "image_id": 38741,
+      "prediction": "Shirt",
+      "confidence": 0.678358793258667
+    },
+    {
+      "path": "train/Shirt/172516.jpg",
+      "image_id": 45811,
+      "prediction": "Jacket",
+      "confidence": 0.5742711424827576
+    },
+    {
+      "path": "train/Shirt/234359.jpg",
+      "image_id": 38311,
+      "prediction": "Shirt",
+      "confidence": 0.7984790205955505
+    },
+    {
+      "path": "train/Shirt/203800.jpg",
+      "image_id": 43336,
+      "prediction": "Shirt",
+      "confidence": 0.6181298494338989
+    },
+    {
+      "path": "train/Shirt/251333.jpg",
+      "image_id": 29888,
+      "prediction": "Shirt",
+      "confidence": 0.7720460295677185
+    },
+    {
+      "path": "train/Shirt/54538.jpg",
+      "image_id": 45697,
+      "prediction": "Sweater",
+      "confidence": 0.559316098690033
+    },
+    {
+      "path": "train/Shirt/263997.jpg",
+      "image_id": 32071,
+      "prediction": "Shirt",
+      "confidence": 0.4712941646575928
+    },
+    {
+      "path": "train/Shirt/309744.jpg",
+      "image_id": 26964,
+      "prediction": "Shirt",
+      "confidence": 0.470001220703125
+    },
+    {
+      "path": "train/Shirt/79889.jpg",
+      "image_id": 50022,
+      "prediction": "Shirt",
+      "confidence": 0.6587970852851868
+    },
+    {
+      "path": "train/Shirt/847.jpg",
+      "image_id": 15124,
+      "prediction": "Shirt",
+      "confidence": 0.5054948329925537
+    },
+    {
+      "path": "train/Shirt/245563.jpg",
+      "image_id": 28958,
+      "prediction": "Shirt",
+      "confidence": 0.924895703792572
+    },
+    {
+      "path": "train/Shirt/55922.jpg",
+      "image_id": 45933,
+      "prediction": "Shirt",
+      "confidence": 0.3716384470462799
+    },
+    {
+      "path": "train/Shirt/14841.jpg",
+      "image_id": 18197,
+      "prediction": "Shirt",
+      "confidence": 0.44226983189582825
+    },
+    {
+      "path": "train/Shirt/259793.jpg",
+      "image_id": 31318,
+      "prediction": "Shirt",
+      "confidence": 0.7059810757637024
+    },
+    {
+      "path": "train/Shirt/196197.jpg",
+      "image_id": 43525,
+      "prediction": "Shirt",
+      "confidence": 0.643600344657898
+    },
+    {
+      "path": "train/Shirt/327037.jpg",
+      "image_id": 21330,
+      "prediction": "Shirt",
+      "confidence": 0.7613633871078491
+    },
+    {
+      "path": "train/Shirt/214519.jpg",
+      "image_id": 34952,
+      "prediction": "Shirt",
+      "confidence": 0.7181612253189087
+    },
+    {
+      "path": "train/Shirt/270070.jpg",
+      "image_id": 33120,
+      "prediction": "Shirt",
+      "confidence": 0.4290272295475006
+    },
+    {
+      "path": "train/Shirt/90930.jpg",
+      "image_id": 40012,
+      "prediction": "Shirt",
+      "confidence": 0.7469149827957153
+    },
+    {
+      "path": "train/Shirt/12258.jpg",
+      "image_id": 17592,
+      "prediction": "Shirt",
+      "confidence": 0.7822684049606323
+    },
+    {
+      "path": "train/Shirt/122623.jpg",
+      "image_id": 5942,
+      "prediction": "Coat",
+      "confidence": 0.4011645019054413
+    },
+    {
+      "path": "train/Shirt/270133.jpg",
+      "image_id": 33131,
+      "prediction": "Shirt",
+      "confidence": 0.8757770657539368
+    },
+    {
+      "path": "train/Shirt/299967.jpg",
+      "image_id": 25229,
+      "prediction": "Jacket",
+      "confidence": 0.4811587929725647
+    },
+    {
+      "path": "train/Shirt/313208.jpg",
+      "image_id": 43477,
+      "prediction": "Shirt",
+      "confidence": 0.9235091805458069
+    },
+    {
+      "path": "train/Shirt/72985.jpg",
+      "image_id": 48824,
+      "prediction": "Shirt",
+      "confidence": 0.508354902267456
+    },
+    {
+      "path": "train/Shirt/315787.jpg",
+      "image_id": 34317,
+      "prediction": "Shirt",
+      "confidence": 0.9358562231063843
+    },
+    {
+      "path": "train/Shirt/325837.jpg",
+      "image_id": 32724,
+      "prediction": "Shirt",
+      "confidence": 0.6676364541053772
+    },
+    {
+      "path": "train/Shirt/31553.jpg",
+      "image_id": 4217,
+      "prediction": "Shirt",
+      "confidence": 0.6576768755912781
+    },
+    {
+      "path": "train/Shirt/240635.jpg",
+      "image_id": 28135,
+      "prediction": "Shirt",
+      "confidence": 0.42541807889938354
+    },
+    {
+      "path": "train/Shirt/16534.jpg",
+      "image_id": 18431,
+      "prediction": "Shirt",
+      "confidence": 0.5886622667312622
+    },
+    {
+      "path": "train/Shirt/118339.jpg",
+      "image_id": 3017,
+      "prediction": "Coat",
+      "confidence": 0.5473116636276245
+    },
+    {
+      "path": "train/Shirt/231957.jpg",
+      "image_id": 37858,
+      "prediction": "Shirt",
+      "confidence": 0.4910351037979126
+    },
+    {
+      "path": "train/Shirt/4806.jpg",
+      "image_id": 14509,
+      "prediction": "Shirt",
+      "confidence": 0.836473822593689
+    },
+    {
+      "path": "train/Shirt/12176.jpg",
+      "image_id": 17574,
+      "prediction": "Shirt",
+      "confidence": 0.5385660529136658
+    },
+    {
+      "path": "train/Shirt/147163.jpg",
+      "image_id": 3055,
+      "prediction": "Shirt",
+      "confidence": 0.8194138407707214
+    },
+    {
+      "path": "train/Shirt/320200.jpg",
+      "image_id": 38681,
+      "prediction": "Jacket",
+      "confidence": 0.5917729735374451
+    },
+    {
+      "path": "train/Shirt/259809.jpg",
+      "image_id": 31321,
+      "prediction": "Shirt",
+      "confidence": 0.7306347489356995
+    },
+    {
+      "path": "train/Shirt/104356.jpg",
+      "image_id": 42237,
+      "prediction": "Jacket",
+      "confidence": 0.5960727334022522
+    },
+    {
+      "path": "train/Shirt/232428.jpg",
+      "image_id": 37951,
+      "prediction": "Shirt",
+      "confidence": 0.7913104891777039
+    },
+    {
+      "path": "train/Top/68740.jpg",
+      "image_id": 48135,
+      "prediction": "Top",
+      "confidence": 0.45971354842185974
+    },
+    {
+      "path": "train/Top/106836.jpg",
+      "image_id": 42599,
+      "prediction": "Top",
+      "confidence": 0.786284863948822
+    },
+    {
+      "path": "train/Top/165629.jpg",
+      "image_id": 1509,
+      "prediction": "Top",
+      "confidence": 0.34478959441185
+    },
+    {
+      "path": "train/Top/25466.jpg",
+      "image_id": 20215,
+      "prediction": "Top",
+      "confidence": 0.4865986108779907
+    },
+    {
+      "path": "train/Top/122534.jpg",
+      "image_id": 5925,
+      "prediction": "Top",
+      "confidence": 0.8261405229568481
+    },
+    {
+      "path": "train/Top/306293.jpg",
+      "image_id": 26353,
+      "prediction": "Top",
+      "confidence": 0.7509898543357849
+    },
+    {
+      "path": "train/Top/289645.jpg",
+      "image_id": 23620,
+      "prediction": "Top",
+      "confidence": 0.3366868495941162
+    },
+    {
+      "path": "train/Top/215560.jpg",
+      "image_id": 35157,
+      "prediction": "Top",
+      "confidence": 0.9345667958259583
+    },
+    {
+      "path": "train/Top/38512.jpg",
+      "image_id": 11129,
+      "prediction": "Top",
+      "confidence": 0.7824007272720337
+    },
+    {
+      "path": "train/Top/46074.jpg",
+      "image_id": 12817,
+      "prediction": "Top",
+      "confidence": 0.615921139717102
+    },
+    {
+      "path": "train/Top/284964.jpg",
+      "image_id": 22886,
+      "prediction": "Top",
+      "confidence": 0.4054356515407562
+    },
+    {
+      "path": "train/Top/180179.jpg",
+      "image_id": 41029,
+      "prediction": "Top",
+      "confidence": 0.7553220987319946
+    },
+    {
+      "path": "train/Top/79383.jpg",
+      "image_id": 49953,
+      "prediction": "Top",
+      "confidence": 0.7933321595191956
+    },
+    {
+      "path": "train/Top/164600.jpg",
+      "image_id": 1211,
+      "prediction": "Top",
+      "confidence": 0.5750817060470581
+    },
+    {
+      "path": "train/Top/216528.jpg",
+      "image_id": 35342,
+      "prediction": "Top",
+      "confidence": 0.5218862891197205
+    },
+    {
+      "path": "train/Top/120168.jpg",
+      "image_id": 5818,
+      "prediction": "Top",
+      "confidence": 0.7910074591636658
+    },
+    {
+      "path": "train/Top/246881.jpg",
+      "image_id": 29256,
+      "prediction": "Top",
+      "confidence": 0.6781659126281738
+    },
+    {
+      "path": "train/Top/87888.jpg",
+      "image_id": 39557,
+      "prediction": "Jacket",
+      "confidence": 0.3950653076171875
+    },
+    {
+      "path": "train/Top/99543.jpg",
+      "image_id": 41530,
+      "prediction": "Top",
+      "confidence": 0.7392166256904602
+    },
+    {
+      "path": "train/Top/123503.jpg",
+      "image_id": 4999,
+      "prediction": "Top",
+      "confidence": 0.6040590405464172
+    },
+    {
+      "path": "train/Top/115045.jpg",
+      "image_id": 14532,
+      "prediction": "Top",
+      "confidence": 0.6275127530097961
+    },
+    {
+      "path": "train/Top/56539.jpg",
+      "image_id": 45911,
+      "prediction": "Top",
+      "confidence": 0.7361313104629517
+    },
+    {
+      "path": "train/Top/219248.jpg",
+      "image_id": 35773,
+      "prediction": "Top",
+      "confidence": 0.8716008067131042
+    },
+    {
+      "path": "train/Top/112366.jpg",
+      "image_id": 14127,
+      "prediction": "Jacket",
+      "confidence": 0.35050082206726074
+    },
+    {
+      "path": "train/Top/283315.jpg",
+      "image_id": 22610,
+      "prediction": "Jacket",
+      "confidence": 0.4778166711330414
+    },
+    {
+      "path": "train/Top/307883.jpg",
+      "image_id": 26584,
+      "prediction": "Top",
+      "confidence": 0.8100438714027405
+    },
+    {
+      "path": "train/Top/280644.jpg",
+      "image_id": 22147,
+      "prediction": "Top",
+      "confidence": 0.7513231039047241
+    },
+    {
+      "path": "train/Top/327027.jpg",
+      "image_id": 21294,
+      "prediction": "Top",
+      "confidence": 0.9064951539039612
+    },
+    {
+      "path": "train/Top/48855.jpg",
+      "image_id": 13370,
+      "prediction": "Top",
+      "confidence": 0.8931407332420349
+    },
+    {
+      "path": "train/Top/58215.jpg",
+      "image_id": 46310,
+      "prediction": "Top",
+      "confidence": 0.8903846740722656
+    },
+    {
+      "path": "train/Top/228306.jpg",
+      "image_id": 37268,
+      "prediction": "Top",
+      "confidence": 0.8647827506065369
+    },
+    {
+      "path": "train/Top/188950.jpg",
+      "image_id": 2434,
+      "prediction": "Top",
+      "confidence": 0.46737977862358093
+    },
+    {
+      "path": "train/Top/275271.jpg",
+      "image_id": 21319,
+      "prediction": "Top",
+      "confidence": 0.4754345417022705
+    },
+    {
+      "path": "train/Top/172569.jpg",
+      "image_id": 45853,
+      "prediction": "Top",
+      "confidence": 0.846241295337677
+    },
+    {
+      "path": "train/Top/156336.jpg",
+      "image_id": 3828,
+      "prediction": "Top",
+      "confidence": 0.7550332546234131
+    },
+    {
+      "path": "train/Top/309360.jpg",
+      "image_id": 26882,
+      "prediction": "Top",
+      "confidence": 0.700884997844696
+    },
+    {
+      "path": "train/Top/53741.jpg",
+      "image_id": 45552,
+      "prediction": "Top",
+      "confidence": 0.6703058481216431
+    },
+    {
+      "path": "train/Top/141935.jpg",
+      "image_id": 8718,
+      "prediction": "Top",
+      "confidence": 0.8475525975227356
+    },
+    {
+      "path": "train/Top/223692.jpg",
+      "image_id": 36524,
+      "prediction": "Sweater",
+      "confidence": 0.4103359878063202
+    },
+    {
+      "path": "train/Top/170829.jpg",
+      "image_id": 2339,
+      "prediction": "Coat",
+      "confidence": 0.29038575291633606
+    },
+    {
+      "path": "train/Top/269067.jpg",
+      "image_id": 32982,
+      "prediction": "Top",
+      "confidence": 0.5886502265930176
+    },
+    {
+      "path": "train/Top/275474.jpg",
+      "image_id": 21386,
+      "prediction": "Top",
+      "confidence": 0.6835660338401794
+    },
+    {
+      "path": "train/Top/76632.jpg",
+      "image_id": 49437,
+      "prediction": "Top",
+      "confidence": 0.6478626132011414
+    },
+    {
+      "path": "train/Top/326741.jpg",
+      "image_id": 20991,
+      "prediction": "Top",
+      "confidence": 0.9670587778091431
+    },
+    {
+      "path": "train/Top/316271.jpg",
+      "image_id": 34826,
+      "prediction": "Shorts",
+      "confidence": 0.43607527017593384
+    },
+    {
+      "path": "train/Top/13874.jpg",
+      "image_id": 17986,
+      "prediction": "Top",
+      "confidence": 0.39692673087120056
+    },
+    {
+      "path": "train/Top/279750.jpg",
+      "image_id": 21991,
+      "prediction": "Top",
+      "confidence": 0.8578029870986938
+    },
+    {
+      "path": "train/Top/5960.jpg",
+      "image_id": 16325,
+      "prediction": "Top",
+      "confidence": 0.49240219593048096
+    },
+    {
+      "path": "train/Sweater/294832.jpg",
+      "image_id": 24322,
+      "prediction": "Sweater",
+      "confidence": 0.3723822832107544
+    },
+    {
+      "path": "train/Sweater/93341.jpg",
+      "image_id": 40468,
+      "prediction": "Sweater",
+      "confidence": 0.9645328521728516
+    },
+    {
+      "path": "train/Sweater/249800.jpg",
+      "image_id": 29725,
+      "prediction": "Sweater",
+      "confidence": 0.9717237949371338
+    },
+    {
+      "path": "train/Sweater/69295.jpg",
+      "image_id": 48123,
+      "prediction": "Sweater",
+      "confidence": 0.49828678369522095
+    },
+    {
+      "path": "train/Sweater/163007.jpg",
+      "image_id": 959,
+      "prediction": "Pants",
+      "confidence": 0.2758159935474396
+    },
+    {
+      "path": "train/Sweater/135333.jpg",
+      "image_id": 7754,
+      "prediction": "Sweater",
+      "confidence": 0.5250122547149658
+    },
+    {
+      "path": "train/Sweater/266703.jpg",
+      "image_id": 32508,
+      "prediction": "Sweater",
+      "confidence": 0.8796688318252563
+    },
+    {
+      "path": "train/Sweater/75426.jpg",
+      "image_id": 49242,
+      "prediction": "Sweater",
+      "confidence": 0.7423759698867798
+    },
+    {
+      "path": "train/Sweater/55005.jpg",
+      "image_id": 45775,
+      "prediction": "Sweater",
+      "confidence": 0.6415659785270691
+    },
+    {
+      "path": "train/Sweater/55029.jpg",
+      "image_id": 45778,
+      "prediction": "Sweater",
+      "confidence": 0.9333493709564209
+    },
+    {
+      "path": "train/Sweater/286277.jpg",
+      "image_id": 22953,
+      "prediction": "Sweater",
+      "confidence": 0.5249517560005188
+    },
+    {
+      "path": "train/Sweater/222162.jpg",
+      "image_id": 36250,
+      "prediction": "Jacket",
+      "confidence": 0.6155970692634583
+    },
+    {
+      "path": "train/Sweater/191354.jpg",
+      "image_id": 258,
+      "prediction": "Jacket",
+      "confidence": 0.25792035460472107
+    },
+    {
+      "path": "train/Sweater/200490.jpg",
+      "image_id": 44281,
+      "prediction": "Sweater",
+      "confidence": 0.6821458339691162
+    },
+    {
+      "path": "train/Sweater/325133.jpg",
+      "image_id": 32173,
+      "prediction": "Sweater",
+      "confidence": 0.951132595539093
+    },
+    {
+      "path": "train/Sweater/309158.jpg",
+      "image_id": 26839,
+      "prediction": "Sweater",
+      "confidence": 0.9543035626411438
+    },
+    {
+      "path": "train/Sweater/233438.jpg",
+      "image_id": 38138,
+      "prediction": "Sweater",
+      "confidence": 0.9699315428733826
+    },
+    {
+      "path": "train/Sweater/86147.jpg",
+      "image_id": 39255,
+      "prediction": "Sweater",
+      "confidence": 0.8871238827705383
+    },
+    {
+      "path": "train/Sweater/317903.jpg",
+      "image_id": 35109,
+      "prediction": "Sweater",
+      "confidence": 0.5024974346160889
+    },
+    {
+      "path": "train/Sweater/95462.jpg",
+      "image_id": 40771,
+      "prediction": "Sweater",
+      "confidence": 0.9343503713607788
+    },
+    {
+      "path": "train/Sweater/303026.jpg",
+      "image_id": 25710,
+      "prediction": "Sweater",
+      "confidence": 0.88343346118927
+    },
+    {
+      "path": "train/Sweater/84197.jpg",
+      "image_id": 38907,
+      "prediction": "Sweater",
+      "confidence": 0.6369135975837708
+    },
+    {
+      "path": "train/Sweater/120104.jpg",
+      "image_id": 5451,
+      "prediction": "Sweater",
+      "confidence": 0.9091453552246094
+    },
+    {
+      "path": "train/Sweater/244492.jpg",
+      "image_id": 28767,
+      "prediction": "Sweater",
+      "confidence": 0.9175825715065002
+    },
+    {
+      "path": "train/Sweater/68623.jpg",
+      "image_id": 48113,
+      "prediction": "Sweater",
+      "confidence": 0.9411436319351196
+    },
+    {
+      "path": "train/Sweater/271549.jpg",
+      "image_id": 18573,
+      "prediction": "Sweater",
+      "confidence": 0.7520666122436523
+    },
+    {
+      "path": "train/Sweater/319577.jpg",
+      "image_id": 38024,
+      "prediction": "Sweater",
+      "confidence": 0.5846012830734253
+    },
+    {
+      "path": "train/Sweater/200393.jpg",
+      "image_id": 44257,
+      "prediction": "Sweater",
+      "confidence": 0.7896573543548584
+    },
+    {
+      "path": "train/Sweater/121344.jpg",
+      "image_id": 5720,
+      "prediction": "Sweater",
+      "confidence": 0.7841036915779114
+    },
+    {
+      "path": "train/Sweater/63083.jpg",
+      "image_id": 47212,
+      "prediction": "Top",
+      "confidence": 0.47381991147994995
+    },
+    {
+      "path": "train/Sweater/41637.jpg",
+      "image_id": 11912,
+      "prediction": "Shirt",
+      "confidence": 0.3634853661060333
+    },
+    {
+      "path": "train/Sweater/204266.jpg",
+      "image_id": 44930,
+      "prediction": "Sweater",
+      "confidence": 0.8455237746238708
+    },
+    {
+      "path": "train/Sweater/192293.jpg",
+      "image_id": 1420,
+      "prediction": "Shoes",
+      "confidence": 0.35530993342399597
+    },
+    {
+      "path": "train/Sweater/258534.jpg",
+      "image_id": 31104,
+      "prediction": "Sweater",
+      "confidence": 0.8167334198951721
+    },
+    {
+      "path": "train/Sweater/184755.jpg",
+      "image_id": 6129,
+      "prediction": "Sweater",
+      "confidence": 0.33045095205307007
+    },
+    {
+      "path": "train/Sweater/233868.jpg",
+      "image_id": 38219,
+      "prediction": "Sweater",
+      "confidence": 0.947807788848877
+    },
+    {
+      "path": "train/Sweater/231566.jpg",
+      "image_id": 37811,
+      "prediction": "Sweater",
+      "confidence": 0.9769647121429443
+    },
+    {
+      "path": "train/Sweater/94258.jpg",
+      "image_id": 40638,
+      "prediction": "Sweater",
+      "confidence": 0.6056726574897766
+    },
+    {
+      "path": "train/Sweater/323321.jpg",
+      "image_id": 30442,
+      "prediction": "Jacket",
+      "confidence": 0.3998948037624359
+    },
+    {
+      "path": "train/Sweater/180159.jpg",
+      "image_id": 41006,
+      "prediction": "Pants",
+      "confidence": 0.3684263229370117
+    },
+    {
+      "path": "train/Sweater/312168.jpg",
+      "image_id": 27365,
+      "prediction": "Sweater",
+      "confidence": 0.9831300377845764
+    },
+    {
+      "path": "train/Sweater/252032.jpg",
+      "image_id": 30016,
+      "prediction": "Sweater",
+      "confidence": 0.979369580745697
+    },
+    {
+      "path": "train/Sweater/212899.jpg",
+      "image_id": 34653,
+      "prediction": "Sweater",
+      "confidence": 0.964677631855011
+    },
+    {
+      "path": "train/Sweater/123102.jpg",
+      "image_id": 6041,
+      "prediction": "Sweater",
+      "confidence": 0.893152117729187
+    },
+    {
+      "path": "train/Sweater/62355.jpg",
+      "image_id": 47052,
+      "prediction": "Sweater",
+      "confidence": 0.8019015789031982
+    },
+    {
+      "path": "train/Sweater/312109.jpg",
+      "image_id": 27351,
+      "prediction": "Sweater",
+      "confidence": 0.5405915379524231
+    },
+    {
+      "path": "train/Sweater/120556.jpg",
+      "image_id": 5544,
+      "prediction": "Sweater",
+      "confidence": 0.3714749217033386
+    },
+    {
+      "path": "train/Sweater/276838.jpg",
+      "image_id": 21637,
+      "prediction": "Sweater",
+      "confidence": 0.6972103714942932
+    },
+    {
+      "path": "train/Jacket/84230.jpg",
+      "image_id": 38918,
+      "prediction": "Jacket",
+      "confidence": 0.7630329728126526
+    },
+    {
+      "path": "train/Jacket/330881.jpg",
+      "image_id": 24873,
+      "prediction": "Jacket",
+      "confidence": 0.9341020584106445
+    },
+    {
+      "path": "train/Jacket/5211.jpg",
+      "image_id": 16133,
+      "prediction": "Jacket",
+      "confidence": 0.618174135684967
+    },
+    {
+      "path": "train/Jacket/192854.jpg",
+      "image_id": 2062,
+      "prediction": "Jacket",
+      "confidence": 0.7124984860420227
+    },
+    {
+      "path": "train/Jacket/205449.jpg",
+      "image_id": 31725,
+      "prediction": "Jacket",
+      "confidence": 0.7524247169494629
+    },
+    {
+      "path": "train/Jacket/49807.jpg",
+      "image_id": 13562,
+      "prediction": "Jacket",
+      "confidence": 0.4229872524738312
+    },
+    {
+      "path": "train/Jacket/125035.jpg",
+      "image_id": 6254,
+      "prediction": "Jacket",
+      "confidence": 0.743490993976593
+    },
+    {
+      "path": "train/Jacket/290600.jpg",
+      "image_id": 23776,
+      "prediction": "Jacket",
+      "confidence": 0.915794312953949
+    },
+    {
+      "path": "train/Jacket/221696.jpg",
+      "image_id": 36159,
+      "prediction": "Jacket",
+      "confidence": 0.5794783234596252
+    },
+    {
+      "path": "train/Jacket/224056.jpg",
+      "image_id": 34715,
+      "prediction": "Jacket",
+      "confidence": 0.6455944180488586
+    },
+    {
+      "path": "train/Jacket/58745.jpg",
+      "image_id": 46260,
+      "prediction": "Jacket",
+      "confidence": 0.8891808986663818
+    },
+    {
+      "path": "train/Jacket/83626.jpg",
+      "image_id": 38777,
+      "prediction": "Jacket",
+      "confidence": 0.883030891418457
+    },
+    {
+      "path": "train/Jacket/120310.jpg",
+      "image_id": 5490,
+      "prediction": "Jacket",
+      "confidence": 0.7952247262001038
+    },
+    {
+      "path": "train/Jacket/106371.jpg",
+      "image_id": 42522,
+      "prediction": "Jacket",
+      "confidence": 0.8951553106307983
+    },
+    {
+      "path": "train/Jacket/17075.jpg",
+      "image_id": 18502,
+      "prediction": "Jacket",
+      "confidence": 0.6403183937072754
+    },
+    {
+      "path": "train/Jacket/266103.jpg",
+      "image_id": 32377,
+      "prediction": "Jacket",
+      "confidence": 0.5732225179672241
+    },
+    {
+      "path": "train/Jacket/196518.jpg",
+      "image_id": 43577,
+      "prediction": "Jacket",
+      "confidence": 0.562625527381897
+    },
+    {
+      "path": "train/Jacket/213884.jpg",
+      "image_id": 34835,
+      "prediction": "Jacket",
+      "confidence": 0.5887776017189026
+    },
+    {
+      "path": "train/Jacket/128371.jpg",
+      "image_id": 4585,
+      "prediction": "Jacket",
+      "confidence": 0.781287431716919
+    },
+    {
+      "path": "train/Jacket/82499.jpg",
+      "image_id": 50433,
+      "prediction": "Jacket",
+      "confidence": 0.7496604919433594
+    },
+    {
+      "path": "train/Jacket/144600.jpg",
+      "image_id": 1316,
+      "prediction": "Jacket",
+      "confidence": 0.9168254137039185
+    },
+    {
+      "path": "train/Jacket/132091.jpg",
+      "image_id": 5394,
+      "prediction": "Jacket",
+      "confidence": 0.818771481513977
+    },
+    {
+      "path": "train/Jacket/115323.jpg",
+      "image_id": 14580,
+      "prediction": "Jacket",
+      "confidence": 0.6947941184043884
+    },
+    {
+      "path": "train/Jacket/260062.jpg",
+      "image_id": 31362,
+      "prediction": "Jacket",
+      "confidence": 0.910336434841156
+    },
+    {
+      "path": "train/Jacket/186084.jpg",
+      "image_id": 6153,
+      "prediction": "Jacket",
+      "confidence": 0.47064208984375
+    },
+    {
+      "path": "train/Jacket/92297.jpg",
+      "image_id": 40261,
+      "prediction": "Jacket",
+      "confidence": 0.8428919911384583
+    },
+    {
+      "path": "train/Jacket/264893.jpg",
+      "image_id": 30847,
+      "prediction": "Jacket",
+      "confidence": 0.6691418290138245
+    },
+    {
+      "path": "train/Jacket/18898.jpg",
+      "image_id": 18919,
+      "prediction": "Jacket",
+      "confidence": 0.9325632452964783
+    },
+    {
+      "path": "train/Jacket/61303.jpg",
+      "image_id": 46864,
+      "prediction": "Jacket",
+      "confidence": 0.8726891875267029
+    },
+    {
+      "path": "train/Jacket/220043.jpg",
+      "image_id": 35884,
+      "prediction": "Jacket",
+      "confidence": 0.6176021099090576
+    },
+    {
+      "path": "train/Jacket/332343.jpg",
+      "image_id": 26411,
+      "prediction": "Jacket",
+      "confidence": 0.6284888386726379
+    },
+    {
+      "path": "train/Jacket/323955.jpg",
+      "image_id": 30973,
+      "prediction": "Jacket",
+      "confidence": 0.7932963967323303
+    },
+    {
+      "path": "train/Jacket/169687.jpg",
+      "image_id": 2125,
+      "prediction": "Jacket",
+      "confidence": 0.7745333909988403
+    },
+    {
+      "path": "train/Jacket/267235.jpg",
+      "image_id": 32618,
+      "prediction": "Jacket",
+      "confidence": 0.8203808069229126
+    },
+    {
+      "path": "train/Jacket/163535.jpg",
+      "image_id": 1064,
+      "prediction": "Jacket",
+      "confidence": 0.8343187570571899
+    },
+    {
+      "path": "train/Jacket/230259.jpg",
+      "image_id": 37585,
+      "prediction": "Jacket",
+      "confidence": 0.9438960552215576
+    },
+    {
+      "path": "train/Jacket/141245.jpg",
+      "image_id": 8584,
+      "prediction": "Jacket",
+      "confidence": 0.5785344243049622
+    },
+    {
+      "path": "train/Jacket/90635.jpg",
+      "image_id": 39917,
+      "prediction": "Jacket",
+      "confidence": 0.882228434085846
+    },
+    {
+      "path": "train/Jacket/95217.jpg",
+      "image_id": 39300,
+      "prediction": "Jacket",
+      "confidence": 0.8276602625846863
+    },
+    {
+      "path": "train/Jacket/114951.jpg",
+      "image_id": 14518,
+      "prediction": "Jacket",
+      "confidence": 0.9112568497657776
+    },
+    {
+      "path": "train/Jacket/170190.jpg",
+      "image_id": 2236,
+      "prediction": "Jacket",
+      "confidence": 0.820027232170105
+    },
+    {
+      "path": "train/Jacket/195392.jpg",
+      "image_id": 43368,
+      "prediction": "Jacket",
+      "confidence": 0.42334887385368347
+    },
+    {
+      "path": "train/Jacket/110336.jpg",
+      "image_id": 13788,
+      "prediction": "Jacket",
+      "confidence": 0.8435128331184387
+    },
+    {
+      "path": "train/Jacket/255416.jpg",
+      "image_id": 30619,
+      "prediction": "Jacket",
+      "confidence": 0.8105770945549011
+    },
+    {
+      "path": "train/Jacket/159199.jpg",
+      "image_id": 82,
+      "prediction": "Jacket",
+      "confidence": 0.9615976810455322
+    },
+    {
+      "path": "train/Jacket/119145.jpg",
+      "image_id": 4546,
+      "prediction": "Jacket",
+      "confidence": 0.9269250631332397
+    },
+    {
+      "path": "train/Jacket/232309.jpg",
+      "image_id": 37939,
+      "prediction": "Jacket",
+      "confidence": 0.7492305040359497
+    },
+    {
+      "path": "train/Jacket/81281.jpg",
+      "image_id": 50242,
+      "prediction": "Jacket",
+      "confidence": 0.8033866286277771
+    },
+    {
+      "path": "train/Coat/277559.jpg",
+      "image_id": 21769,
+      "prediction": "Coat",
+      "confidence": 0.5865753293037415
+    },
+    {
+      "path": "train/Coat/221571.jpg",
+      "image_id": 36156,
+      "prediction": "Coat",
+      "confidence": 0.8273574113845825
+    },
+    {
+      "path": "train/Coat/117975.jpg",
+      "image_id": 13713,
+      "prediction": "Coat",
+      "confidence": 0.6542094349861145
+    },
+    {
+      "path": "train/Coat/21727.jpg",
+      "image_id": 23336,
+      "prediction": "Coat",
+      "confidence": 0.48735862970352173
+    },
+    {
+      "path": "train/Coat/39836.jpg",
+      "image_id": 11476,
+      "prediction": "Coat",
+      "confidence": 0.45963722467422485
+    },
+    {
+      "path": "train/Coat/184999.jpg",
+      "image_id": 2903,
+      "prediction": "Coat",
+      "confidence": 0.5631248354911804
+    },
+    {
+      "path": "train/Coat/35518.jpg",
+      "image_id": 10554,
+      "prediction": "Coat",
+      "confidence": 0.6704598069190979
+    },
+    {
+      "path": "train/Coat/224810.jpg",
+      "image_id": 36653,
+      "prediction": "Top",
+      "confidence": 0.2911856472492218
+    },
+    {
+      "path": "train/Coat/101308.jpg",
+      "image_id": 32342,
+      "prediction": "Coat",
+      "confidence": 0.6241225004196167
+    },
+    {
+      "path": "train/Coat/224143.jpg",
+      "image_id": 35021,
+      "prediction": "Coat",
+      "confidence": 0.43682852387428284
+    },
+    {
+      "path": "train/Coat/182991.jpg",
+      "image_id": 14372,
+      "prediction": "Coat",
+      "confidence": 0.7442452907562256
+    },
+    {
+      "path": "train/Coat/16822.jpg",
+      "image_id": 17003,
+      "prediction": "Coat",
+      "confidence": 0.9175743460655212
+    },
+    {
+      "path": "train/Coat/250049.jpg",
+      "image_id": 29768,
+      "prediction": "Coat",
+      "confidence": 0.6625561118125916
+    },
+    {
+      "path": "train/Coat/39608.jpg",
+      "image_id": 11413,
+      "prediction": "Coat",
+      "confidence": 0.8981482982635498
+    },
+    {
+      "path": "train/Coat/297475.jpg",
+      "image_id": 24810,
+      "prediction": "Coat",
+      "confidence": 0.9158983826637268
+    },
+    {
+      "path": "train/Coat/82591.jpg",
+      "image_id": 50449,
+      "prediction": "Coat",
+      "confidence": 0.9264083504676819
+    },
+    {
+      "path": "train/Coat/194106.jpg",
+      "image_id": 43135,
+      "prediction": "Coat",
+      "confidence": 0.607259213924408
+    },
+    {
+      "path": "train/Coat/304625.jpg",
+      "image_id": 26045,
+      "prediction": "Coat",
+      "confidence": 0.8115172982215881
+    },
+    {
+      "path": "train/Coat/162356.jpg",
+      "image_id": 798,
+      "prediction": "Coat",
+      "confidence": 0.8175017833709717
+    },
+    {
+      "path": "train/Coat/91133.jpg",
+      "image_id": 40051,
+      "prediction": "Coat",
+      "confidence": 0.8167741894721985
+    },
+    {
+      "path": "train/Coat/91414.jpg",
+      "image_id": 40112,
+      "prediction": "Jacket",
+      "confidence": 0.5778744220733643
+    },
+    {
+      "path": "train/Coat/84500.jpg",
+      "image_id": 38951,
+      "prediction": "Coat",
+      "confidence": 0.7460848689079285
+    },
+    {
+      "path": "train/Coat/44349.jpg",
+      "image_id": 12415,
+      "prediction": "Coat",
+      "confidence": 0.7624627947807312
+    },
+    {
+      "path": "train/Coat/110263.jpg",
+      "image_id": 13772,
+      "prediction": "Coat",
+      "confidence": 0.7540422677993774
+    },
+    {
+      "path": "train/Coat/290557.jpg",
+      "image_id": 23771,
+      "prediction": "Coat",
+      "confidence": 0.6543048620223999
+    },
+    {
+      "path": "train/Coat/147986.jpg",
+      "image_id": 3255,
+      "prediction": "Coat",
+      "confidence": 0.9210788607597351
+    },
+    {
+      "path": "train/Coat/276588.jpg",
+      "image_id": 21583,
+      "prediction": "Coat",
+      "confidence": 0.9517115950584412
+    },
+    {
+      "path": "train/Coat/82993.jpg",
+      "image_id": 49656,
+      "prediction": "Shirt",
+      "confidence": 0.3854304850101471
+    },
+    {
+      "path": "train/Coat/252357.jpg",
+      "image_id": 30084,
+      "prediction": "Coat",
+      "confidence": 0.25919947028160095
+    },
+    {
+      "path": "train/Coat/276105.jpg",
+      "image_id": 21491,
+      "prediction": "Coat",
+      "confidence": 0.6873876452445984
+    },
+    {
+      "path": "train/Coat/254625.jpg",
+      "image_id": 30448,
+      "prediction": "Coat",
+      "confidence": 0.9442465305328369
+    },
+    {
+      "path": "train/Coat/143142.jpg",
+      "image_id": 2481,
+      "prediction": "Coat",
+      "confidence": 0.43871599435806274
+    },
+    {
+      "path": "train/Coat/160294.jpg",
+      "image_id": 343,
+      "prediction": "Coat",
+      "confidence": 0.7205933928489685
+    },
+    {
+      "path": "train/Coat/138228.jpg",
+      "image_id": 3556,
+      "prediction": "Coat",
+      "confidence": 0.4864220917224884
+    },
+    {
+      "path": "train/Coat/180763.jpg",
+      "image_id": 41617,
+      "prediction": "Coat",
+      "confidence": 0.721375584602356
+    },
+    {
+      "path": "train/Coat/156069.jpg",
+      "image_id": 4619,
+      "prediction": "Coat",
+      "confidence": 0.8527857065200806
+    },
+    {
+      "path": "train/Coat/321539.jpg",
+      "image_id": 28574,
+      "prediction": "Jacket",
+      "confidence": 0.5266181826591492
+    },
+    {
+      "path": "train/Coat/174175.jpg",
+      "image_id": 47400,
+      "prediction": "Coat",
+      "confidence": 0.9490034580230713
+    },
+    {
+      "path": "train/Coat/252957.jpg",
+      "image_id": 26646,
+      "prediction": "Coat",
+      "confidence": 0.9570339322090149
+    },
+    {
+      "path": "train/Coat/44917.jpg",
+      "image_id": 12569,
+      "prediction": "Coat",
+      "confidence": 0.32178547978401184
+    },
+    {
+      "path": "train/Coat/279136.jpg",
+      "image_id": 21858,
+      "prediction": "Coat",
+      "confidence": 0.8339520692825317
+    },
+    {
+      "path": "train/Coat/199208.jpg",
+      "image_id": 44037,
+      "prediction": "Coat",
+      "confidence": 0.6345767974853516
+    },
+    {
+      "path": "train/Coat/275549.jpg",
+      "image_id": 21397,
+      "prediction": "Coat",
+      "confidence": 0.5475139021873474
+    },
+    {
+      "path": "train/Coat/331025.jpg",
+      "image_id": 25065,
+      "prediction": "Coat",
+      "confidence": 0.585663378238678
+    },
+    {
+      "path": "train/Coat/163858.jpg",
+      "image_id": 1140,
+      "prediction": "Jacket",
+      "confidence": 0.47219645977020264
+    },
+    {
+      "path": "train/Coat/36939.jpg",
+      "image_id": 10801,
+      "prediction": "Coat",
+      "confidence": 0.5419061183929443
+    },
+    {
+      "path": "train/Coat/292155.jpg",
+      "image_id": 24028,
+      "prediction": "Coat",
+      "confidence": 0.9126564860343933
+    },
+    {
+      "path": "train/Coat/187014.jpg",
+      "image_id": 8037,
+      "prediction": "Coat",
+      "confidence": 0.5547676086425781
+    },
+    {
+      "path": "train/Pants/167905.jpg",
+      "image_id": 1957,
+      "prediction": "Pants",
+      "confidence": 0.44328024983406067
+    },
+    {
+      "path": "train/Pants/207129.jpg",
+      "image_id": 33635,
+      "prediction": "Pants",
+      "confidence": 0.6552351117134094
+    },
+    {
+      "path": "train/Pants/284870.jpg",
+      "image_id": 22865,
+      "prediction": "Pants",
+      "confidence": 0.6564839482307434
+    },
+    {
+      "path": "train/Pants/145092.jpg",
+      "image_id": 2410,
+      "prediction": "Pants",
+      "confidence": 0.8010642528533936
+    },
+    {
+      "path": "train/Pants/108353.jpg",
+      "image_id": 42431,
+      "prediction": "Pants",
+      "confidence": 0.7137131690979004
+    },
+    {
+      "path": "train/Pants/77891.jpg",
+      "image_id": 49666,
+      "prediction": "Pants",
+      "confidence": 0.8734808564186096
+    },
+    {
+      "path": "train/Pants/13051.jpg",
+      "image_id": 17787,
+      "prediction": "Pants",
+      "confidence": 0.6690158247947693
+    },
+    {
+      "path": "train/Pants/63475.jpg",
+      "image_id": 47254,
+      "prediction": "Pants",
+      "confidence": 0.967983067035675
+    },
+    {
+      "path": "train/Pants/294485.jpg",
+      "image_id": 24244,
+      "prediction": "Pants",
+      "confidence": 0.46705570816993713
+    },
+    {
+      "path": "train/Pants/94444.jpg",
+      "image_id": 40682,
+      "prediction": "Pants",
+      "confidence": 0.5912260413169861
+    },
+    {
+      "path": "train/Pants/29271.jpg",
+      "image_id": 9237,
+      "prediction": "Pants",
+      "confidence": 0.8112260103225708
+    },
+    {
+      "path": "train/Pants/287854.jpg",
+      "image_id": 23181,
+      "prediction": "Pants",
+      "confidence": 0.973246157169342
+    },
+    {
+      "path": "train/Pants/287100.jpg",
+      "image_id": 23061,
+      "prediction": "Pants",
+      "confidence": 0.8342834115028381
+    },
+    {
+      "path": "train/Pants/111063.jpg",
+      "image_id": 13915,
+      "prediction": "Pants",
+      "confidence": 0.9566709995269775
+    },
+    {
+      "path": "train/Pants/67793.jpg",
+      "image_id": 47973,
+      "prediction": "Pants",
+      "confidence": 0.7493219375610352
+    },
+    {
+      "path": "train/Pants/1232.jpg",
+      "image_id": 15230,
+      "prediction": "Pants",
+      "confidence": 0.9016017317771912
+    },
+    {
+      "path": "train/Pants/73761.jpg",
+      "image_id": 34636,
+      "prediction": "Pants",
+      "confidence": 0.9757595658302307
+    },
+    {
+      "path": "train/Pants/201902.jpg",
+      "image_id": 44524,
+      "prediction": "Pants",
+      "confidence": 0.8193073868751526
+    },
+    {
+      "path": "train/Pants/76465.jpg",
+      "image_id": 49409,
+      "prediction": "Coat",
+      "confidence": 0.48251432180404663
+    },
+    {
+      "path": "train/Pants/250264.jpg",
+      "image_id": 29813,
+      "prediction": "Pants",
+      "confidence": 0.9690069556236267
+    },
+    {
+      "path": "train/Pants/199567.jpg",
+      "image_id": 44119,
+      "prediction": "Pants",
+      "confidence": 0.865294337272644
+    },
+    {
+      "path": "train/Pants/255960.jpg",
+      "image_id": 30715,
+      "prediction": "Pants",
+      "confidence": 0.794069230556488
+    },
+    {
+      "path": "train/Pants/214858.jpg",
+      "image_id": 35015,
+      "prediction": "Pants",
+      "confidence": 0.8290194272994995
+    },
+    {
+      "path": "train/Pants/4941.jpg",
+      "image_id": 16064,
+      "prediction": "Pants",
+      "confidence": 0.8801960349082947
+    },
+    {
+      "path": "train/Pants/173734.jpg",
+      "image_id": 46907,
+      "prediction": "Pants",
+      "confidence": 0.914962649345398
+    },
+    {
+      "path": "train/Pants/199055.jpg",
+      "image_id": 44024,
+      "prediction": "Pants",
+      "confidence": 0.9100267291069031
+    },
+    {
+      "path": "train/Pants/188299.jpg",
+      "image_id": 2763,
+      "prediction": "Pants",
+      "confidence": 0.7855622172355652
+    },
+    {
+      "path": "train/Pants/307888.jpg",
+      "image_id": 26586,
+      "prediction": "Pants",
+      "confidence": 0.9437985420227051
+    },
+    {
+      "path": "train/Pants/260417.jpg",
+      "image_id": 31428,
+      "prediction": "Pants",
+      "confidence": 0.9863837361335754
+    },
+    {
+      "path": "train/Pants/186397.jpg",
+      "image_id": 7552,
+      "prediction": "Pants",
+      "confidence": 0.40737226605415344
+    },
+    {
+      "path": "train/Pants/227735.jpg",
+      "image_id": 37180,
+      "prediction": "Pants",
+      "confidence": 0.7899397015571594
+    },
+    {
+      "path": "train/Pants/290666.jpg",
+      "image_id": 23785,
+      "prediction": "Pants",
+      "confidence": 0.7644768357276917
+    },
+    {
+      "path": "train/Pants/272455.jpg",
+      "image_id": 20844,
+      "prediction": "Pants",
+      "confidence": 0.8418065309524536
+    },
+    {
+      "path": "train/Pants/54676.jpg",
+      "image_id": 45719,
+      "prediction": "Pants",
+      "confidence": 0.9685301184654236
+    },
+    {
+      "path": "train/Pants/321151.jpg",
+      "image_id": 28318,
+      "prediction": "Pants",
+      "confidence": 0.9981124401092529
+    },
+    {
+      "path": "train/Pants/183088.jpg",
+      "image_id": 14512,
+      "prediction": "Pants",
+      "confidence": 0.9363049864768982
+    },
+    {
+      "path": "train/Pants/135769.jpg",
+      "image_id": 5719,
+      "prediction": "Pants",
+      "confidence": 0.9363609552383423
+    },
+    {
+      "path": "train/Pants/219341.jpg",
+      "image_id": 35740,
+      "prediction": "Pants",
+      "confidence": 0.870505154132843
+    },
+    {
+      "path": "train/Pants/148144.jpg",
+      "image_id": 1089,
+      "prediction": "Pants",
+      "confidence": 0.9052108526229858
+    },
+    {
+      "path": "train/Pants/152467.jpg",
+      "image_id": 4115,
+      "prediction": "Pants",
+      "confidence": 0.8686240315437317
+    },
+    {
+      "path": "train/Pants/256046.jpg",
+      "image_id": 30733,
+      "prediction": "Pants",
+      "confidence": 0.9374933242797852
+    },
+    {
+      "path": "train/Pants/110389.jpg",
+      "image_id": 13793,
+      "prediction": "Shoes",
+      "confidence": 0.48040470480918884
+    },
+    {
+      "path": "train/Pants/134719.jpg",
+      "image_id": 7633,
+      "prediction": "Pants",
+      "confidence": 0.6094960570335388
+    },
+    {
+      "path": "train/Pants/215789.jpg",
+      "image_id": 35159,
+      "prediction": "Pants",
+      "confidence": 0.8915926218032837
+    },
+    {
+      "path": "train/Pants/29558.jpg",
+      "image_id": 9333,
+      "prediction": "Pants",
+      "confidence": 0.9705348014831543
+    },
+    {
+      "path": "train/Pants/106697.jpg",
+      "image_id": 42571,
+      "prediction": "Pants",
+      "confidence": 0.9497792720794678
+    },
+    {
+      "path": "train/Pants/41026.jpg",
+      "image_id": 11755,
+      "prediction": "Pants",
+      "confidence": 0.7952280640602112
+    },
+    {
+      "path": "train/Pants/151099.jpg",
+      "image_id": 3723,
+      "prediction": "Pants",
+      "confidence": 0.9698798060417175
+    },
+    {
+      "path": "train/Shorts/184619.jpg",
+      "image_id": 4926,
+      "prediction": "Shorts",
+      "confidence": 0.8600892424583435
+    },
+    {
+      "path": "train/Shorts/112985.jpg",
+      "image_id": 14243,
+      "prediction": "Shorts",
+      "confidence": 0.9861930012702942
+    },
+    {
+      "path": "train/Shorts/287152.jpg",
+      "image_id": 23067,
+      "prediction": "Shorts",
+      "confidence": 0.8357498049736023
+    },
+    {
+      "path": "train/Shorts/289000.jpg",
+      "image_id": 23101,
+      "prediction": "Shorts",
+      "confidence": 0.9897134304046631
+    },
+    {
+      "path": "train/Shorts/128379.jpg",
+      "image_id": 4585,
+      "prediction": "Shorts",
+      "confidence": 0.9683687090873718
+    },
+    {
+      "path": "train/Shorts/110171.jpg",
+      "image_id": 13755,
+      "prediction": "Shorts",
+      "confidence": 0.9584771990776062
+    },
+    {
+      "path": "train/Shorts/259269.jpg",
+      "image_id": 31235,
+      "prediction": "Shorts",
+      "confidence": 0.8366844058036804
+    },
+    {
+      "path": "train/Shorts/136561.jpg",
+      "image_id": 7907,
+      "prediction": "Shorts",
+      "confidence": 0.8803730010986328
+    },
+    {
+      "path": "train/Shorts/252824.jpg",
+      "image_id": 30168,
+      "prediction": "Shorts",
+      "confidence": 0.6604509353637695
+    },
+    {
+      "path": "train/Shorts/284021.jpg",
+      "image_id": 22715,
+      "prediction": "Shorts",
+      "confidence": 0.29402482509613037
+    },
+    {
+      "path": "train/Shorts/232992.jpg",
+      "image_id": 38069,
+      "prediction": "Shorts",
+      "confidence": 0.778002917766571
+    },
+    {
+      "path": "train/Shorts/164955.jpg",
+      "image_id": 1331,
+      "prediction": "Shorts",
+      "confidence": 0.6243298053741455
+    },
+    {
+      "path": "train/Shorts/112362.jpg",
+      "image_id": 14127,
+      "prediction": "Shorts",
+      "confidence": 0.9771081209182739
+    },
+    {
+      "path": "train/Shorts/62173.jpg",
+      "image_id": 46991,
+      "prediction": "Shorts",
+      "confidence": 0.6218084096908569
+    },
+    {
+      "path": "train/Shorts/276550.jpg",
+      "image_id": 21575,
+      "prediction": "Shorts",
+      "confidence": 0.43413785099983215
+    },
+    {
+      "path": "train/Shorts/13705.jpg",
+      "image_id": 17913,
+      "prediction": "Shorts",
+      "confidence": 0.9274048805236816
+    },
+    {
+      "path": "train/Shorts/198646.jpg",
+      "image_id": 43948,
+      "prediction": "Shorts",
+      "confidence": 0.9940584897994995
+    },
+    {
+      "path": "train/Shorts/22036.jpg",
+      "image_id": 17905,
+      "prediction": "Shorts",
+      "confidence": 0.9818490743637085
+    },
+    {
+      "path": "train/Shorts/23827.jpg",
+      "image_id": 19861,
+      "prediction": "Shorts",
+      "confidence": 0.48881983757019043
+    },
+    {
+      "path": "train/Shorts/157966.jpg",
+      "image_id": 5067,
+      "prediction": "Shorts",
+      "confidence": 0.9233030676841736
+    },
+    {
+      "path": "train/Shorts/282539.jpg",
+      "image_id": 22474,
+      "prediction": "Shorts",
+      "confidence": 0.761073112487793
+    },
+    {
+      "path": "train/Shorts/294953.jpg",
+      "image_id": 24343,
+      "prediction": "Shorts",
+      "confidence": 0.9233189225196838
+    },
+    {
+      "path": "train/Shorts/10245.jpg",
+      "image_id": 17158,
+      "prediction": "Shorts",
+      "confidence": 0.2596178650856018
+    },
+    {
+      "path": "train/Shorts/9848.jpg",
+      "image_id": 15439,
+      "prediction": "Shorts",
+      "confidence": 0.9136321544647217
+    },
+    {
+      "path": "train/Shorts/244976.jpg",
+      "image_id": 28853,
+      "prediction": "Shorts",
+      "confidence": 0.7980136871337891
+    },
+    {
+      "path": "train/Shorts/111366.jpg",
+      "image_id": 13972,
+      "prediction": "Shorts",
+      "confidence": 0.661256730556488
+    },
+    {
+      "path": "train/Shorts/142684.jpg",
+      "image_id": 8830,
+      "prediction": "Shorts",
+      "confidence": 0.9439967274665833
+    },
+    {
+      "path": "train/Shorts/127261.jpg",
+      "image_id": 5112,
+      "prediction": "Shorts",
+      "confidence": 0.3800182640552521
+    },
+    {
+      "path": "train/Shorts/278306.jpg",
+      "image_id": 20422,
+      "prediction": "Shorts",
+      "confidence": 0.9217574000358582
+    },
+    {
+      "path": "train/Shorts/110328.jpg",
+      "image_id": 13783,
+      "prediction": "Shorts",
+      "confidence": 0.797194242477417
+    },
+    {
+      "path": "train/Shorts/169533.jpg",
+      "image_id": 601,
+      "prediction": "Shorts",
+      "confidence": 0.9574839472770691
+    },
+    {
+      "path": "train/Shorts/82836.jpg",
+      "image_id": 50506,
+      "prediction": "Shorts",
+      "confidence": 0.8322347402572632
+    },
+    {
+      "path": "train/Shorts/123939.jpg",
+      "image_id": 6060,
+      "prediction": "Shorts",
+      "confidence": 0.9535788893699646
+    },
+    {
+      "path": "train/Shorts/31089.jpg",
+      "image_id": 9646,
+      "prediction": "Shorts",
+      "confidence": 0.6750450730323792
+    },
+    {
+      "path": "train/Shorts/300241.jpg",
+      "image_id": 25283,
+      "prediction": "Shorts",
+      "confidence": 0.9931436777114868
+    },
+    {
+      "path": "train/Shorts/212346.jpg",
+      "image_id": 29305,
+      "prediction": "Shorts",
+      "confidence": 0.9146935343742371
+    },
+    {
+      "path": "train/Shorts/149059.jpg",
+      "image_id": 3407,
+      "prediction": "Shorts",
+      "confidence": 0.645255982875824
+    },
+    {
+      "path": "train/Shorts/312667.jpg",
+      "image_id": 43045,
+      "prediction": "Shorts",
+      "confidence": 0.9453535676002502
+    },
+    {
+      "path": "train/Shorts/46538.jpg",
+      "image_id": 12991,
+      "prediction": "Shorts",
+      "confidence": 0.9494723081588745
+    },
+    {
+      "path": "train/Shorts/3359.jpg",
+      "image_id": 15777,
+      "prediction": "Shorts",
+      "confidence": 0.6743634343147278
+    },
+    {
+      "path": "train/Shorts/158401.jpg",
+      "image_id": 5161,
+      "prediction": "Shorts",
+      "confidence": 0.8450814485549927
+    },
+    {
+      "path": "train/Shorts/234842.jpg",
+      "image_id": 38410,
+      "prediction": "Shorts",
+      "confidence": 0.6526967883110046
+    },
+    {
+      "path": "train/Shorts/308408.jpg",
+      "image_id": 26708,
+      "prediction": "Shorts",
+      "confidence": 0.9518560171127319
+    },
+    {
+      "path": "train/Shorts/46381.jpg",
+      "image_id": 12966,
+      "prediction": "Shorts",
+      "confidence": 0.8332433104515076
+    },
+    {
+      "path": "train/Shorts/47625.jpg",
+      "image_id": 13236,
+      "prediction": "Shorts",
+      "confidence": 0.9818971157073975
+    },
+    {
+      "path": "train/Shorts/326220.jpg",
+      "image_id": 31371,
+      "prediction": "Shorts",
+      "confidence": 0.8858914375305176
+    },
+    {
+      "path": "train/Shorts/252874.jpg",
+      "image_id": 30183,
+      "prediction": "Shorts",
+      "confidence": 0.9565733671188354
+    },
+    {
+      "path": "train/Shorts/274218.jpg",
+      "image_id": 21184,
+      "prediction": "Shorts",
+      "confidence": 0.7402166724205017
+    },
+    {
+      "path": "train/Shoes/326709.jpg",
+      "image_id": 20920,
+      "prediction": "Shoes",
+      "confidence": 0.999556839466095
+    },
+    {
+      "path": "train/Shoes/263668.jpg",
+      "image_id": 32021,
+      "prediction": "Shoes",
+      "confidence": 0.9788949489593506
+    },
+    {
+      "path": "train/Shoes/212553.jpg",
+      "image_id": 34582,
+      "prediction": "Shoes",
+      "confidence": 0.8141312599182129
+    },
+    {
+      "path": "train/Shoes/217141.jpg",
+      "image_id": 34256,
+      "prediction": "Shoes",
+      "confidence": 0.8394824266433716
+    },
+    {
+      "path": "train/Shoes/255588.jpg",
+      "image_id": 30648,
+      "prediction": "Shoes",
+      "confidence": 0.9852199554443359
+    },
+    {
+      "path": "train/Shoes/165741.jpg",
+      "image_id": 1494,
+      "prediction": "Shoes",
+      "confidence": 0.9891096353530884
+    },
+    {
+      "path": "train/Shoes/228313.jpg",
+      "image_id": 37269,
+      "prediction": "Shoes",
+      "confidence": 0.9976319074630737
+    },
+    {
+      "path": "train/Shoes/299313.jpg",
+      "image_id": 25110,
+      "prediction": "Shoes",
+      "confidence": 0.7228541374206543
+    },
+    {
+      "path": "train/Shoes/195346.jpg",
+      "image_id": 43359,
+      "prediction": "Shoes",
+      "confidence": 0.9527734518051147
+    },
+    {
+      "path": "train/Shoes/247257.jpg",
+      "image_id": 29310,
+      "prediction": "Shoes",
+      "confidence": 0.9899957180023193
+    },
+    {
+      "path": "train/Shoes/312075.jpg",
+      "image_id": 27344,
+      "prediction": "Shoes",
+      "confidence": 0.4273303151130676
+    },
+    {
+      "path": "train/Shoes/70262.jpg",
+      "image_id": 48410,
+      "prediction": "Shoes",
+      "confidence": 0.9833041429519653
+    },
+    {
+      "path": "train/Shoes/286901.jpg",
+      "image_id": 23034,
+      "prediction": "Shoes",
+      "confidence": 0.8430823087692261
+    },
+    {
+      "path": "train/Shoes/273127.jpg",
+      "image_id": 20984,
+      "prediction": "Shoes",
+      "confidence": 0.9781709313392639
+    },
+    {
+      "path": "train/Shoes/199635.jpg",
+      "image_id": 44132,
+      "prediction": "Shoes",
+      "confidence": 0.5530118942260742
+    },
+    {
+      "path": "train/Shoes/275450.jpg",
+      "image_id": 21383,
+      "prediction": "Shoes",
+      "confidence": 0.9462617039680481
+    },
+    {
+      "path": "train/Shoes/329766.jpg",
+      "image_id": 24002,
+      "prediction": "Shoes",
+      "confidence": 0.9887009859085083
+    },
+    {
+      "path": "train/Shoes/273393.jpg",
+      "image_id": 21036,
+      "prediction": "Shoes",
+      "confidence": 0.9533818960189819
+    },
+    {
+      "path": "train/Shoes/271924.jpg",
+      "image_id": 20749,
+      "prediction": "Shoes",
+      "confidence": 0.9816005229949951
+    },
+    {
+      "path": "train/Shoes/110968.jpg",
+      "image_id": 13902,
+      "prediction": "Shoes",
+      "confidence": 0.8229749202728271
+    },
+    {
+      "path": "train/Shoes/191580.jpg",
+      "image_id": 551,
+      "prediction": "Shoes",
+      "confidence": 0.9817571043968201
+    },
+    {
+      "path": "train/Shoes/20853.jpg",
+      "image_id": 19335,
+      "prediction": "Shoes",
+      "confidence": 0.9575386047363281
+    },
+    {
+      "path": "train/Shoes/170197.jpg",
+      "image_id": 2237,
+      "prediction": "Shoes",
+      "confidence": 0.9532340168952942
+    },
+    {
+      "path": "train/Shoes/311759.jpg",
+      "image_id": 25449,
+      "prediction": "Shoes",
+      "confidence": 0.9888730645179749
+    },
+    {
+      "path": "train/Shoes/246430.jpg",
+      "image_id": 29147,
+      "prediction": "Shoes",
+      "confidence": 0.9914597272872925
+    },
+    {
+      "path": "train/Shoes/81961.jpg",
+      "image_id": 49448,
+      "prediction": "Shoes",
+      "confidence": 0.9902164936065674
+    },
+    {
+      "path": "train/Shoes/204786.jpg",
+      "image_id": 26261,
+      "prediction": "Shoes",
+      "confidence": 0.9822002649307251
+    },
+    {
+      "path": "train/Shoes/251716.jpg",
+      "image_id": 29971,
+      "prediction": "Shoes",
+      "confidence": 0.7744793891906738
+    },
+    {
+      "path": "train/Shoes/259962.jpg",
+      "image_id": 31376,
+      "prediction": "Shoes",
+      "confidence": 0.919188916683197
+    },
+    {
+      "path": "train/Shoes/31702.jpg",
+      "image_id": 8689,
+      "prediction": "Shoes",
+      "confidence": 0.7696444988250732
+    },
+    {
+      "path": "train/Shoes/111521.jpg",
+      "image_id": 14005,
+      "prediction": "Shoes",
+      "confidence": 0.9726226925849915
+    },
+    {
+      "path": "train/Shoes/74818.jpg",
+      "image_id": 49124,
+      "prediction": "Pants",
+      "confidence": 0.6814205050468445
+    },
+    {
+      "path": "train/Shoes/148853.jpg",
+      "image_id": 3351,
+      "prediction": "Shoes",
+      "confidence": 0.9511196613311768
+    },
+    {
+      "path": "train/Shoes/321875.jpg",
+      "image_id": 28953,
+      "prediction": "Shoes",
+      "confidence": 0.9822600483894348
+    },
+    {
+      "path": "train/Shoes/24930.jpg",
+      "image_id": 20113,
+      "prediction": "Shoes",
+      "confidence": 0.9450333118438721
+    },
+    {
+      "path": "train/Shoes/120955.jpg",
+      "image_id": 5632,
+      "prediction": "Shoes",
+      "confidence": 0.8091912865638733
+    },
+    {
+      "path": "train/Shoes/214473.jpg",
+      "image_id": 34946,
+      "prediction": "Shoes",
+      "confidence": 0.7937326431274414
+    },
+    {
+      "path": "train/Shoes/702.jpg",
+      "image_id": 15095,
+      "prediction": "Shoes",
+      "confidence": 0.9685487151145935
+    },
+    {
+      "path": "train/Shoes/51830.jpg",
+      "image_id": 45197,
+      "prediction": "Shoes",
+      "confidence": 0.9983620047569275
+    },
+    {
+      "path": "train/Shoes/280025.jpg",
+      "image_id": 22035,
+      "prediction": "Shoes",
+      "confidence": 0.7190069556236267
+    },
+    {
+      "path": "train/Shoes/265357.jpg",
+      "image_id": 32245,
+      "prediction": "Shoes",
+      "confidence": 0.9333263039588928
+    },
+    {
+      "path": "train/Shoes/44765.jpg",
+      "image_id": 12520,
+      "prediction": "Shoes",
+      "confidence": 0.9674473404884338
+    },
+    {
+      "path": "train/Shoes/221566.jpg",
+      "image_id": 36153,
+      "prediction": "Shoes",
+      "confidence": 0.9910236597061157
+    },
+    {
+      "path": "train/Shoes/331314.jpg",
+      "image_id": 25244,
+      "prediction": "Shoes",
+      "confidence": 0.9727599620819092
+    },
+    {
+      "path": "train/Shoes/45393.jpg",
+      "image_id": 12677,
+      "prediction": "Shoes",
+      "confidence": 0.9256466627120972
+    },
+    {
+      "path": "train/Shoes/164944.jpg",
+      "image_id": 1328,
+      "prediction": "Shoes",
+      "confidence": 0.96079421043396
+    },
+    {
+      "path": "train/Shoes/90136.jpg",
+      "image_id": 39885,
+      "prediction": "Shoes",
+      "confidence": 0.9858322143554688
+    },
+    {
+      "path": "train/Shoes/111669.jpg",
+      "image_id": 14025,
+      "prediction": "Shoes",
+      "confidence": 0.98415207862854
+    },
+    {
+      "path": "val/Shirt/92457.jpg",
+      "image_id": 40296,
+      "prediction": "Shirt",
+      "confidence": 0.729871392250061
+    },
+    {
+      "path": "val/Shirt/159056.jpg",
+      "image_id": 55,
+      "prediction": "Shirt",
+      "confidence": 0.36813265085220337
+    },
+    {
+      "path": "val/Shirt/201380.jpg",
+      "image_id": 44358,
+      "prediction": "Jacket",
+      "confidence": 0.3444572985172272
+    },
+    {
+      "path": "val/Shirt/6753.jpg",
+      "image_id": 16475,
+      "prediction": "Jacket",
+      "confidence": 0.6297228932380676
+    },
+    {
+      "path": "val/Shirt/161547.jpg",
+      "image_id": 623,
+      "prediction": "Shorts",
+      "confidence": 0.8534959554672241
+    },
+    {
+      "path": "val/Shirt/232905.jpg",
+      "image_id": 38042,
+      "prediction": "Shirt",
+      "confidence": 0.7846510410308838
+    },
+    {
+      "path": "val/Shirt/128351.jpg",
+      "image_id": 4554,
+      "prediction": "Jacket",
+      "confidence": 0.45589199662208557
+    },
+    {
+      "path": "val/Shirt/162842.jpg",
+      "image_id": 919,
+      "prediction": "Shirt",
+      "confidence": 0.41729825735092163
+    },
+    {
+      "path": "val/Shirt/84556.jpg",
+      "image_id": 38967,
+      "prediction": "Jacket",
+      "confidence": 0.4683181345462799
+    },
+    {
+      "path": "val/Shirt/68786.jpg",
+      "image_id": 48144,
+      "prediction": "Jacket",
+      "confidence": 0.5628916621208191
+    },
+    {
+      "path": "val/Shirt/209323.jpg",
+      "image_id": 34049,
+      "prediction": "Shirt",
+      "confidence": 0.6992395520210266
+    },
+    {
+      "path": "val/Shirt/110414.jpg",
+      "image_id": 13798,
+      "prediction": "Shirt",
+      "confidence": 0.36298468708992004
+    },
+    {
+      "path": "val/Top/38096.jpg",
+      "image_id": 11079,
+      "prediction": "Shoes",
+      "confidence": 0.3552617132663727
+    },
+    {
+      "path": "val/Top/157467.jpg",
+      "image_id": 4932,
+      "prediction": "Top",
+      "confidence": 0.46271568536758423
+    },
+    {
+      "path": "val/Top/154277.jpg",
+      "image_id": 4109,
+      "prediction": "Top",
+      "confidence": 0.6600005030632019
+    },
+    {
+      "path": "val/Top/270306.jpg",
+      "image_id": 33178,
+      "prediction": "Shirt",
+      "confidence": 0.3555954694747925
+    },
+    {
+      "path": "val/Top/75211.jpg",
+      "image_id": 49192,
+      "prediction": "Sweater",
+      "confidence": 0.49746382236480713
+    },
+    {
+      "path": "val/Top/292447.jpg",
+      "image_id": 24085,
+      "prediction": "Jacket",
+      "confidence": 0.5890423059463501
+    },
+    {
+      "path": "val/Top/160370.jpg",
+      "image_id": 361,
+      "prediction": "Shirt",
+      "confidence": 0.31528258323669434
+    },
+    {
+      "path": "val/Top/5537.jpg",
+      "image_id": 16217,
+      "prediction": "Jacket",
+      "confidence": 0.27696287631988525
+    },
+    {
+      "path": "val/Top/231935.jpg",
+      "image_id": 37850,
+      "prediction": "Jacket",
+      "confidence": 0.4289914667606354
+    },
+    {
+      "path": "val/Top/816.jpg",
+      "image_id": 15118,
+      "prediction": "Jacket",
+      "confidence": 0.635312557220459
+    },
+    {
+      "path": "val/Top/132826.jpg",
+      "image_id": 7344,
+      "prediction": "Coat",
+      "confidence": 0.48172295093536377
+    },
+    {
+      "path": "val/Top/62093.jpg",
+      "image_id": 47014,
+      "prediction": "Top",
+      "confidence": 0.551875650882721
+    },
+    {
+      "path": "val/Sweater/43848.jpg",
+      "image_id": 12320,
+      "prediction": "Coat",
+      "confidence": 0.7139305472373962
+    },
+    {
+      "path": "val/Sweater/62807.jpg",
+      "image_id": 47134,
+      "prediction": "Shorts",
+      "confidence": 0.3428218960762024
+    },
+    {
+      "path": "val/Sweater/5686.jpg",
+      "image_id": 16258,
+      "prediction": "Jacket",
+      "confidence": 0.35778138041496277
+    },
+    {
+      "path": "val/Sweater/310473.jpg",
+      "image_id": 27102,
+      "prediction": "Sweater",
+      "confidence": 0.3838905990123749
+    },
+    {
+      "path": "val/Sweater/142714.jpg",
+      "image_id": 8836,
+      "prediction": "Shirt",
+      "confidence": 0.3606337606906891
+    },
+    {
+      "path": "val/Sweater/319308.jpg",
+      "image_id": 37703,
+      "prediction": "Shirt",
+      "confidence": 0.35198310017585754
+    },
+    {
+      "path": "val/Sweater/225381.jpg",
+      "image_id": 36762,
+      "prediction": "Shirt",
+      "confidence": 0.3679870367050171
+    },
+    {
+      "path": "val/Sweater/195858.jpg",
+      "image_id": 43457,
+      "prediction": "Coat",
+      "confidence": 0.8796219825744629
+    },
+    {
+      "path": "val/Sweater/221096.jpg",
+      "image_id": 36061,
+      "prediction": "Sweater",
+      "confidence": 0.5921934247016907
+    },
+    {
+      "path": "val/Sweater/86379.jpg",
+      "image_id": 39294,
+      "prediction": "Top",
+      "confidence": 0.5782747864723206
+    },
+    {
+      "path": "val/Sweater/71718.jpg",
+      "image_id": 38139,
+      "prediction": "Jacket",
+      "confidence": 0.3825856149196625
+    },
+    {
+      "path": "val/Sweater/163113.jpg",
+      "image_id": 985,
+      "prediction": "Coat",
+      "confidence": 0.4455655813217163
+    },
+    {
+      "path": "val/Jacket/12095.jpg",
+      "image_id": 17562,
+      "prediction": "Top",
+      "confidence": 0.7086226940155029
+    },
+    {
+      "path": "val/Jacket/287868.jpg",
+      "image_id": 23182,
+      "prediction": "Jacket",
+      "confidence": 0.385275274515152
+    },
+    {
+      "path": "val/Jacket/230834.jpg",
+      "image_id": 37522,
+      "prediction": "Jacket",
+      "confidence": 0.9026430249214172
+    },
+    {
+      "path": "val/Jacket/327109.jpg",
+      "image_id": 21376,
+      "prediction": "Jacket",
+      "confidence": 0.6196948289871216
+    },
+    {
+      "path": "val/Jacket/218846.jpg",
+      "image_id": 35668,
+      "prediction": "Jacket",
+      "confidence": 0.8388653993606567
+    },
+    {
+      "path": "val/Jacket/284342.jpg",
+      "image_id": 22765,
+      "prediction": "Sweater",
+      "confidence": 0.31268247961997986
+    },
+    {
+      "path": "val/Jacket/203002.jpg",
+      "image_id": 44686,
+      "prediction": "Sweater",
+      "confidence": 0.48671698570251465
+    },
+    {
+      "path": "val/Jacket/168859.jpg",
+      "image_id": 2034,
+      "prediction": "Jacket",
+      "confidence": 0.7186397910118103
+    },
+    {
+      "path": "val/Jacket/165782.jpg",
+      "image_id": 1499,
+      "prediction": "Jacket",
+      "confidence": 0.5948123335838318
+    },
+    {
+      "path": "val/Jacket/225.jpg",
+      "image_id": 19420,
+      "prediction": "Shoes",
+      "confidence": 0.8536272048950195
+    },
+    {
+      "path": "val/Jacket/220807.jpg",
+      "image_id": 36009,
+      "prediction": "Jacket",
+      "confidence": 0.6907666921615601
+    },
+    {
+      "path": "val/Jacket/202655.jpg",
+      "image_id": 43445,
+      "prediction": "Jacket",
+      "confidence": 0.9192957878112793
+    },
+    {
+      "path": "val/Coat/263901.jpg",
+      "image_id": 32056,
+      "prediction": "Jacket",
+      "confidence": 0.8019153475761414
+    },
+    {
+      "path": "val/Coat/305213.jpg",
+      "image_id": 26174,
+      "prediction": "Coat",
+      "confidence": 0.5249758958816528
+    },
+    {
+      "path": "val/Coat/89484.jpg",
+      "image_id": 39018,
+      "prediction": "Jacket",
+      "confidence": 0.43531733751296997
+    },
+    {
+      "path": "val/Coat/263538.jpg",
+      "image_id": 31990,
+      "prediction": "Jacket",
+      "confidence": 0.8571179509162903
+    },
+    {
+      "path": "val/Coat/175753.jpg",
+      "image_id": 48854,
+      "prediction": "Coat",
+      "confidence": 0.6877135038375854
+    },
+    {
+      "path": "val/Coat/134835.jpg",
+      "image_id": 7657,
+      "prediction": "Coat",
+      "confidence": 0.5964382886886597
+    },
+    {
+      "path": "val/Coat/243296.jpg",
+      "image_id": 28584,
+      "prediction": "Top",
+      "confidence": 0.5065430402755737
+    },
+    {
+      "path": "val/Coat/137208.jpg",
+      "image_id": 8006,
+      "prediction": "Jacket",
+      "confidence": 0.3550545871257782
+    },
+    {
+      "path": "val/Coat/112619.jpg",
+      "image_id": 14170,
+      "prediction": "Jacket",
+      "confidence": 0.6965014934539795
+    },
+    {
+      "path": "val/Coat/53795.jpg",
+      "image_id": 45567,
+      "prediction": "Coat",
+      "confidence": 0.8872178196907043
+    },
+    {
+      "path": "val/Coat/133593.jpg",
+      "image_id": 7456,
+      "prediction": "Coat",
+      "confidence": 0.7564471960067749
+    },
+    {
+      "path": "val/Coat/236911.jpg",
+      "image_id": 26429,
+      "prediction": "Coat",
+      "confidence": 0.33926263451576233
+    },
+    {
+      "path": "val/Pants/219573.jpg",
+      "image_id": 35806,
+      "prediction": "Pants",
+      "confidence": 0.9712905287742615
+    },
+    {
+      "path": "val/Pants/44678.jpg",
+      "image_id": 12501,
+      "prediction": "Shorts",
+      "confidence": 0.3742299973964691
+    },
+    {
+      "path": "val/Pants/11623.jpg",
+      "image_id": 17462,
+      "prediction": "Pants",
+      "confidence": 0.5989086627960205
+    },
+    {
+      "path": "val/Pants/103831.jpg",
+      "image_id": 42148,
+      "prediction": "Pants",
+      "confidence": 0.926205575466156
+    },
+    {
+      "path": "val/Pants/10262.jpg",
+      "image_id": 17161,
+      "prediction": "Pants",
+      "confidence": 0.6729940176010132
+    },
+    {
+      "path": "val/Pants/220203.jpg",
+      "image_id": 35909,
+      "prediction": "Shorts",
+      "confidence": 0.3009013831615448
+    },
+    {
+      "path": "val/Pants/24849.jpg",
+      "image_id": 20094,
+      "prediction": "Pants",
+      "confidence": 0.573330283164978
+    },
+    {
+      "path": "val/Pants/220361.jpg",
+      "image_id": 35944,
+      "prediction": "Pants",
+      "confidence": 0.6846596002578735
+    },
+    {
+      "path": "val/Pants/330085.jpg",
+      "image_id": 24194,
+      "prediction": "Shoes",
+      "confidence": 0.4123246967792511
+    },
+    {
+      "path": "val/Pants/208685.jpg",
+      "image_id": 33931,
+      "prediction": "Pants",
+      "confidence": 0.583734929561615
+    },
+    {
+      "path": "val/Pants/238032.jpg",
+      "image_id": 27656,
+      "prediction": "Pants",
+      "confidence": 0.9084042310714722
+    },
+    {
+      "path": "val/Pants/294574.jpg",
+      "image_id": 24259,
+      "prediction": "Pants",
+      "confidence": 0.5216147899627686
+    },
+    {
+      "path": "val/Shorts/247440.jpg",
+      "image_id": 29341,
+      "prediction": "Shorts",
+      "confidence": 0.6456290483474731
+    },
+    {
+      "path": "val/Shorts/38873.jpg",
+      "image_id": 11252,
+      "prediction": "Shorts",
+      "confidence": 0.38670602440834045
+    },
+    {
+      "path": "val/Shorts/309782.jpg",
+      "image_id": 26969,
+      "prediction": "Shorts",
+      "confidence": 0.9823988080024719
+    },
+    {
+      "path": "val/Shorts/65725.jpg",
+      "image_id": 47528,
+      "prediction": "Shorts",
+      "confidence": 0.9941879510879517
+    },
+    {
+      "path": "val/Shorts/291399.jpg",
+      "image_id": 23917,
+      "prediction": "Shorts",
+      "confidence": 0.9310166239738464
+    },
+    {
+      "path": "val/Shorts/22812.jpg",
+      "image_id": 19593,
+      "prediction": "Jacket",
+      "confidence": 0.4608514904975891
+    },
+    {
+      "path": "val/Shorts/171556.jpg",
+      "image_id": 2474,
+      "prediction": "Shorts",
+      "confidence": 0.3178211748600006
+    },
+    {
+      "path": "val/Shorts/161682.jpg",
+      "image_id": 650,
+      "prediction": "Shorts",
+      "confidence": 0.5383403897285461
+    },
+    {
+      "path": "val/Shorts/178831.jpg",
+      "image_id": 39794,
+      "prediction": "Shorts",
+      "confidence": 0.7690403461456299
+    },
+    {
+      "path": "val/Shorts/30627.jpg",
+      "image_id": 9498,
+      "prediction": "Shorts",
+      "confidence": 0.9939223527908325
+    },
+    {
+      "path": "val/Shorts/123636.jpg",
+      "image_id": 5197,
+      "prediction": "Top",
+      "confidence": 0.39289358258247375
+    },
+    {
+      "path": "val/Shorts/50522.jpg",
+      "image_id": 49859,
+      "prediction": "Shorts",
+      "confidence": 0.9341371059417725
+    },
+    {
+      "path": "val/Shoes/73060.jpg",
+      "image_id": 48843,
+      "prediction": "Shoes",
+      "confidence": 0.4075853228569031
+    },
+    {
+      "path": "val/Shoes/228491.jpg",
+      "image_id": 37297,
+      "prediction": "Shoes",
+      "confidence": 0.9386395215988159
+    },
+    {
+      "path": "val/Shoes/320766.jpg",
+      "image_id": 27872,
+      "prediction": "Shoes",
+      "confidence": 0.9268730282783508
+    },
+    {
+      "path": "val/Shoes/326424.jpg",
+      "image_id": 18710,
+      "prediction": "Shoes",
+      "confidence": 0.8775832653045654
+    },
+    {
+      "path": "val/Shoes/60351.jpg",
+      "image_id": 46687,
+      "prediction": "Shoes",
+      "confidence": 0.9974992871284485
+    },
+    {
+      "path": "val/Shoes/119627.jpg",
+      "image_id": 5349,
+      "prediction": "Shoes",
+      "confidence": 0.7492702603340149
+    },
+    {
+      "path": "val/Shoes/125922.jpg",
+      "image_id": 6406,
+      "prediction": "Shoes",
+      "confidence": 0.25971463322639465
+    },
+    {
+      "path": "val/Shoes/52541.jpg",
+      "image_id": 45330,
+      "prediction": "Shoes",
+      "confidence": 0.5104572176933289
+    },
+    {
+      "path": "val/Shoes/125183.jpg",
+      "image_id": 6276,
+      "prediction": "Shoes",
+      "confidence": 0.8819097280502319
+    },
+    {
+      "path": "val/Shoes/174912.jpg",
+      "image_id": 48209,
+      "prediction": "Shoes",
+      "confidence": 0.6543277502059937
+    },
+    {
+      "path": "val/Shoes/215249.jpg",
+      "image_id": 35088,
+      "prediction": "Shoes",
+      "confidence": 0.723358690738678
+    },
+    {
+      "path": "val/Shoes/76940.jpg",
+      "image_id": 49493,
+      "prediction": "Shoes",
+      "confidence": 0.9977571368217468
+    }
+  ]
+}
